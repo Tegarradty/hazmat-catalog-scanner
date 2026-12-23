@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- The browser refuses to send anything to another site from this page. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Hazmat Catalog Scanner: find regulated products in your store</title>
+<meta name="description" content="Drop in your Shopify or WooCommerce product export and see which products may be hazmat to ship. Free, no sign-up, and your file never leaves your browser.">
+<meta name="theme-color" content="#d3a469">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="font/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="box">
+  <div class="wrap">
+    <div class="pitch">
+      <p class="brand">Hazmat Catalog Scanner</p>
+      <h1>Find the hazmat hiding in your catalog</h1>
+      <p class="lead">USPS now charges $50 per commercial package with undeclared hazmat. These everyday products can count:</p>
+      <ul class="examples">
+        <li><span data-class="3"></span>Perfume and nail polish</li>
+        <li><span data-class="9"></span>Power banks and earbuds</li>
+        <li><span data-class="2.1"></span>Hairspray and lighters</li>
+        <li><span data-class="8"></span>Drain and rust cleaners</li>
+      </ul>
+    </div>
+
+    <section class="label" aria-labelledby="start">
+      <h2 id="start">Scan your products</h2>
+      <p id="engine" class="note bad">The scanner has not loaded. If this message stays, update your browser and reload.</p>
+      <label class="drop" id="drop"><strong>Choose your product CSV</strong><span>or drop it here</span><input id="file" type="file" accept=".csv,.tsv,.txt,text/csv"></label>
+      <p class="how">In Shopify or WooCommerce, open Products and choose Export.</p>
+      <div id="message" class="note" role="status" hidden></div>
+      <button type="button" id="sample">Try a sample store</button>
+      <details id="paste"><summary>Paste product titles instead</summary>
+        <label for="titles">One title per line</label>
+        <textarea id="titles" rows="5" spellcheck="false" placeholder="Midnight Rose Eau de Parfum&#10;Bluetooth Speaker&#10;Cotton Tote Bag"></textarea>
+        <button type="button" id="scan-titles">Scan titles</button>
+      </details>
+      <p class="private">Free, no sign-up. Your catalog stays in your browser and is not uploaded.</p>
+    </section>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="results" hidden>
+    <div class="top">
+      <div><h2 id="headline" tabindex="-1"></h2><p id="summary"></p></div>
+      <div class="actions"><button type="button" id="download" class="main">Download report</button><button type="button" id="email">Copy supplier email</button><button type="button" id="print">Print this list</button></div>
+    </div>
+    <p id="copied" role="status"></p>
+    <textarea id="email-text" rows="10" readonly hidden aria-label="Supplier email"></textarea>
+    <div id="notes"></div>
+    <div class="tabs" role="group" aria-label="Show products"></div>
+    <p id="tab-note"></p>
+    <ul id="list"></ul>
+    <button type="button" id="more" hidden></button>
+  </section>
+
+  <section class="next">
+    <h2>When a product is flagged</h2>
+    <ol>
+      <li><strong>Ask for the SDS</strong>Your supplier should have a Safety Data Sheet for any hazardous product.</li>
+      <li><strong>Read Section 14</strong>Transport information says whether the product is regulated, and how.</li>
+      <li><strong>Check carrier rules</strong>Do this before you print a label. Many of these items cannot fly.</li>
+    </ol>
+  </section>
+</main>
+<footer><div class="wrap">
+  <p id="disclaimer"></p>
+  <p>Term list <span id="version"></span>, not reviewed by a certified hazmat specialist. Classes and UN numbers follow <a href="https://www.ecfr.gov/current/title-49/section-172.101" rel="noopener noreferrer" target="_blank">49 CFR 172.101</a>. Fee details are in <a href="https://support.goshippo.com/hc/en-us/articles/15969609312539-How-to-Ship-HAZMAT-with-USPS" rel="noopener noreferrer" target="_blank">Shippo's USPS hazmat guide</a>.</p>
+  <p>Not affiliated with USPS, Shopify or WooCommerce. <a href="https://github.com/Tegarradty/hazmat-catalog-scanner/issues" rel="noopener noreferrer" target="_blank">Report a wrong result</a></p>
+</div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

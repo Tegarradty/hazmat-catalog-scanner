@@ -1,0 +1,11 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Image Src
+midnight-rose,Midnight Rose Eau de Parfum,"<p>Warm rose and amber. Ingredients: Alcohol Denat., Fragrance, Water.</p>",Sample Store,Health & Beauty,Perfume,"fragrance, gift",TRUE,Size,50 ml,SMP-001,
+midnight-rose,,,,,,,,,100 ml,SMP-002,
+red-licorice,Red Licorice,"<p>A glossy cherry red. 10-free formula.</p>",Sample Store,Health & Beauty,Nail Polish,"new",TRUE,Title,Default Title,SMP-003,
+trail-lamp,Trail Headlamp,"<p>Bright and light. Built-in 1200mAh battery charges by USB-C.</p>",Sample Store,Sporting Goods,Lighting,"camping",TRUE,Title,Default Title,SMP-004,
+sea-salt-spray,Sea Salt Texture Spray,"<p>Matte texture in a pump bottle.</p>",Sample Store,Health & Beauty,Hair Care,"hair",TRUE,Title,Default Title,SMP-005,
+phone-case,Slim Phone Case for iPhone 15,"<p>Fits with wireless chargers. Phone not included.</p>",Sample Store,Electronics,Phone Cases,"accessories",TRUE,Color,Black,SMP-006,
+lavender-oil,Lavender Essential Oil,"<p>Pure steam-distilled lavender.</p>",Sample Store,Home,Aromatherapy,"wellness",TRUE,Title,Default Title,SMP-007,
+hand-cream,Oat Hand Cream,"<p>With cetearyl alcohol and shea butter. Alcohol-free scent.</p>",Sample Store,Health & Beauty,Skin Care,"vegan",TRUE,Title,Default Title,SMP-008,
+tote,Canvas Tote Bag,"<p>Heavy cotton canvas. Matches any outfit.</p>",Sample Store,Apparel,Bags,"cotton",TRUE,Title,Default Title,SMP-009,
+torch,Kitchen Torch,"<p>For creme brulee. Butane not included.</p>",Sample Store,Kitchen,Tools,"cooking",TRUE,Title,Default Title,SMP-010,

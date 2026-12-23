@@ -1,0 +1,9 @@
+{
+  "name": "hazmat-catalog-scanner",
+  "version": "2.1.0",
+  "description": "Finds products in an online store catalog that may be regulated as hazardous materials when shipped",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.9" },
+  "scripts": { "start": "node src/server.js", "build": "node src/build.js", "measure": "node src/measure.js", "test": "node --test" }
+}
